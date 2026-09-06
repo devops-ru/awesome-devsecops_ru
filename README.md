@@ -29,6 +29,7 @@
 * [CONTINUOUS SECURITY IN THE DEVOPS WORLD by JULIEN VEHENT from MOZILLA SECURITY](https://jvehent.github.io/continuous-security-talk/#/)
 * [Саммари “Unit Testing Your Kubernetes Configurations Using Open Policy Agent — Gareth Rushgrove”, KubeCon + CloudNativeCon Europe 2019](https://medium.com/@Nklya/summary-unit-testing-your-kubernetes-configurations-using-open-policy-agent-gareth-rushgrove-81c3e6e15a91)
 * [Software Security Field Guide for the Bewildered от Ian Miell](https://zwischenzugs.com/2019/09/22/software-security-field-guide-for-the-bewildered/)
+* [CI/CD Security Testing With an Autonomous Pentest Agent](https://dark-moon.org/blog/autonomous-penetration-testing-ci-cd-pipeline/)
 * [The Path Less Traveled: Abusing Kubernetes Defaults, Black Hat USA 2019](https://speakerdeck.com/iancoldwater/the-path-less-traveled-abusing-kubernetes-defaults)
 * Серия статей про безопасность Docker от Swordfish Security:
   * [Безопасность Docker](https://swordfishsecurity.ru/blog/docker_security)
